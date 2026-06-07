@@ -1,0 +1,13 @@
+{
+  "itemGroup.mccollect": "Example Mod Tab",
+  "block.mccollect.example_block": "Example Block",
+  "item.mccollect.example_item": "Example Item",
+
+  "mccollect.configuration.title": "MC Collect Configs",
+  "mccollect.configuration.section.mccollect.common.toml": "MC Collect Configs",
+  "mccollect.configuration.section.mccollect.common.toml.title": "MC Collect Configs",
+  "mccollect.configuration.items": "Item List",
+  "mccollect.configuration.logDirtBlock": "Log Dirt Block",
+  "mccollect.configuration.magicNumberIntroduction": "Magic Number Text",
+  "mccollect.configuration.magicNumber": "Magic Number"
+}
